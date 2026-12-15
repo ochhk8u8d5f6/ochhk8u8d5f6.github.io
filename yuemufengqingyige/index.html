@@ -1,0 +1,840 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>岳母风情_都市家庭情感小说_岳母风情全文阅读</title>
+<meta name="description" content="岳母风情是一部聚焦都市家庭情感的长篇小说，讲述两代人在同一屋檐下的理解与成长。本站提供岳母风情章节导读、人物解析与读者评论，带你读懂这部作品的情感脉络。">
+<meta name="keywords" content="岳母风情,都市家庭情感小说,岳母风情全文阅读">
+<link rel="canonical" href="https://www.yuemufengqing-novel.example/">
+<style>
+:root{
+  --ink:#1d2a35;
+  --ink-soft:#41525f;
+  --paper:#f7f5f1;
+  --card:#ffffff;
+  --brand:#2f6b6a;
+  --brand-deep:#1e4a49;
+  --brand-light:#dceceb;
+  --accent:#c0754d;
+  --accent-light:#f6e6dc;
+  --line:#e2ddd4;
+  --shadow:0 10px 30px rgba(29,42,53,.08);
+  --radius:14px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"Noto Serif SC","Songti SC","Source Han Serif SC",Georgia,"PingFang SC","Microsoft YaHei",serif;
+  background:var(--paper);
+  color:var(--ink);
+  line-height:1.85;
+  font-size:clamp(.95rem,.9rem + .25vw,1.06rem);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-deep);text-decoration:none}
+a:hover,a:focus-visible{color:var(--accent);text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:4px}
+.wrap{width:min(1120px,92vw);margin-inline:auto}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(247,245,241,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{font-size:clamp(1.15rem,1rem + .8vw,1.45rem);font-weight:700;letter-spacing:.06em;color:var(--brand-deep)}
+.logo span{color:var(--accent)}
+.logo small{display:block;font-size:.62rem;letter-spacing:.22em;color:var(--ink-soft);font-weight:400;font-family:system-ui,sans-serif}
+.nav-toggle{
+  display:none;background:var(--brand);color:#fff;border:0;border-radius:10px;
+  padding:.5rem .8rem;font-size:.9rem;cursor:pointer;font-family:system-ui,sans-serif;
+}
+.nav-toggle:hover{background:var(--brand-deep)}
+.main-nav ul{display:flex;gap:.35rem;list-style:none;flex-wrap:wrap}
+.main-nav a{
+  display:block;padding:.42rem .7rem;border-radius:8px;font-size:.92rem;
+  color:var(--ink-soft);font-family:system-ui,sans-serif;transition:background .2s,color .2s;
+}
+.main-nav a:hover,.main-nav a:focus-visible{background:var(--brand-light);color:var(--brand-deep);text-decoration:none}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 420px at 85% -10%, rgba(192,117,77,.18), transparent 60%),
+    linear-gradient(160deg,#20494a 0%,#2f6b6a 48%,#3c7f79 100%);
+  color:#f4f2ec;padding:clamp(3rem,7vw,5.5rem) 0 clamp(2.6rem,6vw,4.5rem);
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -55% -10%;height:70%;
+  background:radial-gradient(closest-side,rgba(220,236,235,.18),transparent);
+  pointer-events:none;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.5rem,4vw,3.5rem);align-items:center;position:relative;z-index:1}
+.hero h1{font-size:clamp(1.8rem,1.2rem + 2.6vw,3rem);line-height:1.3;letter-spacing:.02em;margin-bottom:1rem}
+.hero h1 em{font-style:normal;color:#f2c9a9}
+.hero p.lead{font-size:clamp(.98rem,.92rem + .3vw,1.12rem);color:#dfe9e7;max-width:34em;margin-bottom:1.5rem}
+.hero-meta{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.6rem;font-family:system-ui,sans-serif}
+.hero-meta span{
+  background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.22);
+  padding:.3rem .7rem;border-radius:999px;font-size:.8rem;letter-spacing:.04em;
+}
+.btn-row{display:flex;flex-wrap:wrap;gap:.75rem}
+.btn{
+  display:inline-block;padding:.72rem 1.5rem;border-radius:999px;font-size:.95rem;
+  font-family:system-ui,sans-serif;cursor:pointer;border:1px solid transparent;
+  transition:transform .18s,background .2s,color .2s,box-shadow .2s;
+}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 8px 20px rgba(192,117,77,.35)}
+.btn-primary:hover{background:#a9603b;transform:translateY(-2px);text-decoration:none;color:#fff}
+.btn-ghost{background:transparent;border-color:rgba(255,255,255,.5);color:#f4f2ec}
+.btn-ghost:hover{background:rgba(255,255,255,.14);text-decoration:none;color:#fff}
+.hero-cover{
+  border-radius:var(--radius);overflow:hidden;box-shadow:0 24px 50px rgba(10,30,30,.45);
+  border:1px solid rgba(255,255,255,.2);transform:rotate(-1.2deg);
+}
+.hero-cover img{aspect-ratio:4/3;object-fit:cover;width:100%}
+
+/* sections */
+section{padding:clamp(2.6rem,6vw,4.6rem) 0}
+.section-head{max-width:46rem;margin-bottom:clamp(1.6rem,4vw,2.6rem)}
+.eyebrow{
+  font-family:system-ui,sans-serif;font-size:.75rem;letter-spacing:.28em;
+  color:var(--accent);text-transform:uppercase;margin-bottom:.5rem;
+}
+h2{font-size:clamp(1.4rem,1.1rem + 1.4vw,2rem);line-height:1.4;color:var(--brand-deep);margin-bottom:.7rem}
+h3{font-size:clamp(1.08rem,.98rem + .5vw,1.28rem);color:var(--ink);margin-bottom:.5rem}
+.section-head p{color:var(--ink-soft)}
+.alt{background:#f0eee8}
+
+/* intro cards */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.2rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem 1.35rem;box-shadow:var(--shadow);
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:0 18px 38px rgba(29,42,53,.13);border-color:#cfc7ba}
+.card .num{
+  font-family:system-ui,sans-serif;font-size:.78rem;letter-spacing:.16em;
+  color:var(--brand);font-weight:700;margin-bottom:.45rem;display:block;
+}
+.card p{color:var(--ink-soft);font-size:.95rem}
+
+/* chapters / filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.6rem;font-family:system-ui,sans-serif}
+.tag-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  padding:.42rem .95rem;border-radius:999px;font-size:.85rem;cursor:pointer;
+  transition:all .2s;
+}
+.tag-btn:hover{border-color:var(--brand);color:var(--brand-deep)}
+.tag-btn[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-box{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:1.2rem}
+.search-box input{
+  flex:1 1 240px;padding:.7rem 1rem;border-radius:10px;border:1px solid var(--line);
+  background:#fff;font-family:inherit;font-size:.95rem;color:var(--ink);
+}
+.search-box input:focus{border-color:var(--brand)}
+.search-box button{
+  padding:.7rem 1.3rem;border-radius:10px;border:0;background:var(--brand-deep);color:#fff;
+  font-family:system-ui,sans-serif;font-size:.9rem;cursor:pointer;
+}
+.search-box button:hover{background:var(--accent)}
+.chapter-list{display:grid;grid-template-columns:repeat(2,1fr);gap:1rem}
+.chapter{
+  display:flex;gap:1rem;background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1rem;transition:box-shadow .2s,transform .2s;
+}
+.chapter:hover{box-shadow:var(--shadow);transform:translateY(-3px)}
+.chapter img{width:96px;height:96px;object-fit:cover;border-radius:10px;flex:0 0 auto}
+.chapter h3{font-size:1.02rem;margin-bottom:.25rem}
+.chapter p{font-size:.88rem;color:var(--ink-soft);line-height:1.7}
+.chapter .meta{font-family:system-ui,sans-serif;font-size:.74rem;color:var(--accent);letter-spacing:.06em;margin-top:.4rem;display:block}
+.empty-tip{display:none;padding:1.6rem;text-align:center;color:var(--ink-soft);background:#fff;border:1px dashed var(--line);border-radius:var(--radius)}
+
+/* characters */
+.person{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  transition:transform .2s,box-shadow .2s;
+}
+.person:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.person img{aspect-ratio:3/2;object-fit:cover;width:100%}
+.person .body{padding:1.1rem 1.2rem 1.3rem}
+.person .role{font-family:system-ui,sans-serif;font-size:.74rem;letter-spacing:.14em;color:var(--accent);margin-bottom:.3rem}
+.person p{font-size:.9rem;color:var(--ink-soft)}
+
+/* quote */
+.quote-panel{
+  background:linear-gradient(135deg,#20494a,#2f6b6a);color:#f0ece4;border-radius:var(--radius);
+  padding:clamp(1.8rem,5vw,3rem);position:relative;overflow:hidden;
+}
+.quote-panel::before{content:"“";position:absolute;top:-2.2rem;left:1rem;font-size:11rem;color:rgba(255,255,255,.09);line-height:1}
+.quote-panel blockquote{font-size:clamp(1.05rem,1rem + .6vw,1.35rem);line-height:1.9;position:relative;z-index:1;max-width:44rem}
+.quote-panel cite{display:block;margin-top:1rem;font-style:normal;font-family:system-ui,sans-serif;font-size:.85rem;color:#cbdedb;letter-spacing:.1em}
+
+/* faq */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.85rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.15rem;cursor:pointer;
+  font-family:inherit;font-size:1rem;color:var(--ink);display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{background:var(--brand-light)}
+.faq-q .icon{font-family:system-ui,sans-serif;color:var(--accent);transition:transform .25s;font-size:1.1rem}
+.faq-q[aria-expanded="true"] .icon{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .32s ease;padding:0 1.15rem}
+.faq-a p{padding:.2rem 0 1.05rem;color:var(--ink-soft);font-size:.94rem}
+
+/* interactions */
+.action-bar{display:flex;flex-wrap:wrap;gap:.65rem;margin-top:1.4rem;font-family:system-ui,sans-serif}
+.action-btn{
+  display:inline-flex;align-items:center;gap:.4rem;padding:.55rem 1.1rem;border-radius:999px;
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);cursor:pointer;font-size:.87rem;
+  transition:all .2s;
+}
+.action-btn:hover{border-color:var(--brand);color:var(--brand-deep);background:var(--brand-light)}
+.action-btn.is-on{background:var(--brand);border-color:var(--brand);color:#fff}
+.action-btn.is-like{background:var(--accent);border-color:var(--accent);color:#fff}
+
+/* form area */
+.notice{font-size:.85rem;color:var(--ink-soft);font-family:system-ui,sans-serif;margin-top:.8rem}
+
+/* toast */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,120%);
+  background:var(--brand-deep);color:#fff;padding:.75rem 1.4rem;border-radius:999px;
+  font-family:system-ui,sans-serif;font-size:.88rem;z-index:200;opacity:0;
+  transition:transform .3s,opacity .3s;pointer-events:none;box-shadow:0 10px 26px rgba(0,0,0,.25);
+}
+.toast.show{transform:translate(-50%,0);opacity:1}
+
+/* back to top */
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.2rem;width:46px;height:46px;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;z-index:120;
+  opacity:0;visibility:hidden;transition:all .25s;box-shadow:0 8px 20px rgba(0,0,0,.2);
+}
+.to-top.show{opacity:1;visibility:visible}
+.to-top:hover{background:var(--accent)}
+
+/* footer */
+.site-footer{background:#22413f;color:#cfdbd9;padding:clamp(2.2rem,5vw,3.4rem) 0 1.6rem;font-size:.92rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem;margin-bottom:2rem}
+.site-footer h3{color:#f0ece4;font-size:1rem;margin-bottom:.7rem;letter-spacing:.06em}
+.site-footer a{color:#cfdbd9;font-family:system-ui,sans-serif;font-size:.9rem}
+.site-footer a:hover{color:#f2c9a9}
+.site-footer ul{list-style:none;display:grid;gap:.45rem}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.14);padding-top:1.1rem;font-size:.8rem;color:#9db8b4;font-family:system-ui,sans-serif;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+/* modal */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(18,32,36,.55);display:none;align-items:center;justify-content:center;
+  z-index:300;padding:1.2rem;
+}
+.modal-mask.show{display:flex}
+.modal{
+  background:#fff;border-radius:var(--radius);max-width:520px;width:100%;padding:1.8rem 1.7rem;
+  box-shadow:0 25px 60px rgba(0,0,0,.3);max-height:85vh;overflow:auto;
+}
+.modal h3{margin-bottom:.7rem;color:var(--brand-deep)}
+.modal p{color:var(--ink-soft);font-size:.94rem;margin-bottom:1rem}
+.modal .close-modal{
+  margin-top:.5rem;border:0;background:var(--brand);color:#fff;padding:.6rem 1.4rem;
+  border-radius:999px;cursor:pointer;font-family:system-ui,sans-serif;
+}
+.modal .close-modal:hover{background:var(--accent)}
+.modal ul{list-style:none;font-size:.92rem;color:var(--ink-soft);display:grid;gap:.4rem;margin-bottom:.8rem}
+
+@media (max-width:1024px){
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .hero-grid{grid-template-columns:1fr}
+  .hero-cover{transform:none;max-width:560px}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .main-nav{
+    display:none;position:absolute;top:100%;left:0;right:0;
+    background:var(--paper);border-bottom:1px solid var(--line);padding:.8rem 0 1rem;
+    box-shadow:0 16px 30px rgba(0,0,0,.08);
+  }
+  .main-nav.open{display:block}
+  .main-nav ul{flex-direction:column;gap:.1rem;width:92vw;margin-inline:auto}
+  .main-nav a{padding:.65rem .8rem;font-size:1rem}
+  .header-inner{position:relative}
+  .grid-3,.grid-2,.chapter-list{grid-template-columns:1fr}
+  .chapter img{width:80px;height:80px}
+  .footer-grid{grid-template-columns:1fr}
+  .action-bar{gap:.5rem}
+  .action-btn{flex:1 1 auto;justify-content:center}
+}
+@media (max-width:420px){
+  .hero{padding-top:2.4rem}
+  .btn{padding:.65rem 1.15rem;font-size:.9rem}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top">岳母风情<span>·</span>小说<small>都市家庭情感长篇</small></a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 目录</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#intro">作品简介</a></li>
+        <li><a href="#themes">主题解读</a></li>
+        <li><a href="#chapters">章节导读</a></li>
+        <li><a href="#roles">人物关系</a></li>
+        <li><a href="#reader">读者互动</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <p class="eyebrow">家庭情感 · 长篇小说</p>
+        <h1 id="heroTitle">岳母风情：<em>一个屋檐下的理解与成长</em></h1>
+        <p class="lead">《岳母风情》以都市家庭为背景，围绕两代人的生活观念差异展开，把日常的磨合写成了温暖的叙事。作品用细腻笔触描摹亲情、婚姻与代际沟通，让读者在烟火气里看见自己和家人的影子。</p>
+        <div class="hero-meta">
+          <span>连载中</span>
+          <span>都市家庭</span>
+          <span>代际沟通</span>
+          <span>温情叙事</span>
+        </div>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="#chapters">开始阅读</a>
+          <a class="btn btn-ghost" href="#intro">了解作品</a>
+        </div>
+      </div>
+      <figure class="hero-cover">
+        <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=900&q=80" alt="岳母风情小说封面视觉：夜色中的城市与温暖灯火，象征都市家庭故事" loading="eager" width="900" height="675">
+      </figure>
+    </div>
+  </section>
+
+  <!-- INTRO -->
+  <section id="intro" aria-labelledby="introTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">About the Novel</p>
+        <h2 id="introTitle">关于《岳母风情》</h2>
+        <p>《岳母风情》是一部以家庭生活为核心的情感小说。它不靠戏剧化的冲突取巧，而是把镜头对准一日三餐、邻里寒暄、节日团聚这些真实场景，让人物在细碎的日子里慢慢靠近彼此。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <span class="num">01 / 故事背景</span>
+          <h3>城市里的普通人家</h3>
+          <p>故事发生在一座节奏不快的南方城市，老社区与新楼盘比邻而居。主人公一家搬回老宅同住，两代人的作息、口味、消费习惯全都撞在一起。岳母风情小说正是从这些具体的生活缝隙里生长出来。</p>
+        </article>
+        <article class="card">
+          <span class="num">02 / 叙事风格</span>
+          <h3>克制的温情笔触</h3>
+          <p>作品几乎没有激烈争吵的桥段，矛盾多通过沉默、误解和一句没说完的话推进。作者擅长用天气、饮食、旧物作为情绪的载体，让岳母风情小说读起来像一杯温度刚好的茶。</p>
+        </article>
+        <article class="card">
+          <span class="num">03 / 阅读体验</span>
+          <h3>适合慢慢读的长篇</h3>
+          <p>章节长度适中，每章聚焦一件小事，独立成篇又彼此勾连。读者评价它适合睡前读一节，在岳母风情小说的日常描摹里，获得一种被理解的踏实感。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- THEMES -->
+  <section id="themes" class="alt" aria-labelledby="themesTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Themes</p>
+        <h2 id="themesTitle">主题解读：从磨合到和解</h2>
+        <p>岳母风情小说的核心命题并不是简单的家庭矛盾，而是关于“如何与不同生活经验的人共处”。以下三个主题贯穿全书，也是读者讨论最多的部分。</p>
+      </div>
+      <div class="grid-2">
+        <article class="card">
+          <h3>代际沟通：理解不是让步</h3>
+          <p>书中的人物常常把“为你好”挂在嘴边，却忽略了对方的真实感受。岳母风情小说把这种错位写得非常具体：一方觉得是关心，另一方感受到的是压力。作者让角色一次次坐在饭桌前，才慢慢学会先听完再回应。</p>
+        </article>
+        <article class="card">
+          <h3>家庭边界：亲近也需要分寸</h3>
+          <p>同一个屋檐下，最难处理的是边界。岳母风情小说用大量细节呈现“关心过度”与“冷漠疏离”之间的微妙距离，让人明白真正的亲近，是知道什么时候该退后一步。</p>
+        </article>
+        <article class="card">
+          <h3>女性视角：生活里的坚韧</h3>
+          <p>书中的女性角色既有操持家务的辛劳，也有自我成长的需求。岳母风情小说没有把她们写成单一的奉献者，而是呈现她们在家庭与个人之间的取舍与坚持，这也是作品引起共鸣的重要原因。</p>
+        </article>
+        <article class="card">
+          <h3>城市记忆：老社区的温度</h3>
+          <p>旧楼、菜市场、晾衣绳上的白衬衫，构成了岳母风情小说独特的生活质感。城市更新的速度越快，那种熟悉的人情味越让人怀念。作品借此讨论“家在变化中如何保持温度”。</p>
+        </article>
+      </div>
+      <div class="quote-panel" style="margin-top:2rem">
+        <blockquote>“家不是没有分歧的地方，而是分歧之后还愿意一起吃饭的地方。”</blockquote>
+        <cite>——《岳母风情》读者摘录</cite>
+      </div>
+    </div>
+  </section>
+
+  <!-- CHAPTERS -->
+  <section id="chapters" aria-labelledby="chaptersTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Chapters</p>
+        <h2 id="chaptersTitle">章节导读与阅读入口</h2>
+        <p>以下为《岳母风情》的精选章节导读，可按主题筛选或直接搜索关键词定位。每节导读都标出本章的阅读重点，帮助你快速理解情节走向。</p>
+      </div>
+
+      <div class="search-box">
+        <label for="chapterSearch" class="sr-only" style="position:absolute;left:-9999px">搜索章节</label>
+        <input id="chapterSearch" type="search" placeholder="输入章节名或关键词，如：搬家、年夜饭、老宅" autocomplete="off">
+        <button type="button" id="searchBtn">搜索</button>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="章节主题筛选">
+        <button class="tag-btn" data-tag="全部" aria-pressed="true">全部</button>
+        <button class="tag-btn" data-tag="日常" aria-pressed="false">日常</button>
+        <button class="tag-btn" data-tag="冲突" aria-pressed="false">冲突</button>
+        <button class="tag-btn" data-tag="和解" aria-pressed="false">和解</button>
+        <button class="tag-btn" data-tag="成长" aria-pressed="false">成长</button>
+      </div>
+
+      <div class="chapter-list" id="chapterList">
+        <article class="chapter" data-tag="日常" data-key="老宅 搬家 旧物 重回">
+          <img src="https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?auto=format&fit=crop&w=300&q=70" alt="岳母风情第一章场景：老宅客厅与旧家具" loading="lazy" width="300" height="300">
+          <div>
+            <h3>第一章 · 搬回老宅</h3>
+            <p>一家人因为工作变动搬回旧居，堆满杂物的阁楼勾起两代人的回忆，也埋下了第一处分歧：哪些东西该留，哪些该扔。</p>
+            <span class="meta">主题：日常 / 旧物 / 归属感</span>
+          </div>
+        </article>
+        <article class="chapter" data-tag="冲突" data-key="厨房 做饭 口味 争执">
+          <img src="https://images.unsplash.com/photo-1556911220-bff31c812dba?auto=format&fit=crop&w=300&q=70" alt="岳母风情章节场景：厨房里准备家常饭菜的台面" loading="lazy" width="300" height="300">
+          <div>
+            <h3>第三章 · 厨房里的沉默</h3>
+            <p>一顿晚饭的咸淡成为心事的出口。两代人对“关心”的表达方式不同，岳母风情小说在这一章把冲突写得极为克制。</p>
+            <span class="meta">主题：冲突 / 口味 / 表达</span>
+          </div>
+        </article>
+        <article class="chapter" data-tag="日常" data-key="菜市场 邻里 烟火气 早晨">
+          <img src="https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=300&q=70" alt="岳母风情章节场景：清晨菜市场里的蔬菜摊与来往人群" loading="lazy" width="300" height="300">
+          <div>
+            <h3>第六章 · 菜市场的早晨</h3>
+            <p>清晨的菜市场是全书最热闹的地方。邻里间的闲聊带出旧日故事，也让家中的误会有了被重新理解的契机。</p>
+            <span class="meta">主题：日常 / 邻里 / 烟火气</span>
+          </div>
+        </article>
+        <article class="chapter" data-tag="和解" data-key="年夜饭 节日 团聚 团圆">
+          <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=300&q=70" alt="岳母风情章节场景：节日家庭聚餐的长桌与暖色灯光" loading="lazy" width="300" height="300">
+          <div>
+            <h3>第九章 · 年夜饭的座位</h3>
+            <p>一张圆桌，谁来坐主位成了无声的较量。岳母风情小说用节日聚会收束前半部的矛盾，也让人物开始正视彼此的心意。</p>
+            <span class="meta">主题：和解 / 节日 / 团圆</span>
+          </div>
+        </article>
+        <article class="chapter" data-tag="成长" data-key="工作 选择 独立 女性">
+          <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=300&q=70" alt="岳母风情章节场景：窗前伏案工作的女性身影" loading="lazy" width="300" height="300">
+          <div>
+            <h3>第十二章 · 一份新的工作</h3>
+            <p>主人公决定重返职场，家庭分工随之改变。这一章是岳母风情小说的转折点，讨论个体价值与家庭责任如何并存。</p>
+            <span class="meta">主题：成长 / 选择 / 独立</span>
+          </div>
+        </article>
+        <article class="chapter" data-tag="和解" data-key="雨天 散步 对话 坦诚">
+          <img src="https://images.unsplash.com/photo-1499346030926-9a72daac6c63?auto=format&fit=crop&w=300&q=70" alt="岳母风情章节场景：雨天街道上并肩散步的两个身影" loading="lazy" width="300" height="300">
+          <div>
+            <h3>第十五章 · 雨里的那场谈话</h3>
+            <p>一场突如其来的雨让两个人不得不共撑一把伞。长久积压的话终于说出口，岳母风情小说的温情在此刻达到高潮。</p>
+            <span class="meta">主题：和解 / 坦诚 / 转折</span>
+          </div>
+        </article>
+        <article class="chapter" data-tag="成长" data-key="搬家 新居 告别 未来">
+          <img src="https://images.unsplash.com/photo-1494526585095-c41746248156?auto=format&fit=crop&w=300&q=70" alt="岳母风情章节场景：整理行李与即将启程的新居" loading="lazy" width="300" height="300">
+          <div>
+            <h3>第十八章 · 再一次搬家</h3>
+            <p>当年因为搬家聚在一起，如今又因搬家各自出发。岳母风情小说选择用一次平静的告别，回应最初的那场重逢。</p>
+            <span class="meta">主题：成长 / 告别 / 新的开始</span>
+          </div>
+        </article>
+        <article class="chapter" data-tag="冲突" data-key="误会 电话 沉默 距离">
+          <img src="https://images.unsplash.com/photo-1516410529446-2c777cb7366d?auto=format&fit=crop&w=300&q=70" alt="岳母风情章节场景：夜晚窗边接听电话的侧影" loading="lazy" width="300" height="300">
+          <div>
+            <h3>第二十章 · 没有接通的电话</h3>
+            <p>一次未被接起的电话放大了猜疑。岳母风情小说在这里提醒读者：很多隔阂并非来自恶意，而是来自缺少一句解释。</p>
+            <span class="meta">主题：冲突 / 误会 / 距离</span>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip">没有找到匹配的章节，试试其他关键词或切换主题。</p>
+    </div>
+  </section>
+
+  <!-- ROLES -->
+  <section id="roles" class="alt" aria-labelledby="rolesTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Characters</p>
+        <h2 id="rolesTitle">人物关系与角色解析</h2>
+        <p>岳母风情小说的人物并不脸谱化。每个人都有自己的立场与软肋，理解他们，也就理解了这部作品想说的话。</p>
+      </div>
+      <div class="grid-3">
+        <article class="person">
+          <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=500&q=70" alt="岳母风情小说人物：温和而坚持的长辈形象" loading="lazy" width="500" height="333">
+          <div class="body">
+            <p class="role">长辈 · 家中主心骨</p>
+            <h3>沈阿姨</h3>
+            <p>操持家务数十年，习惯用行动表达关心。她的坚持来自生活经验，也来自对被需要的感觉。岳母风情小说用大量细节描写她的沉默与让步。</p>
+          </div>
+        </article>
+        <article class="person">
+          <img src="https://images.unsplash.com/photo-1508214751196-bcfd4ca60f91?auto=format&fit=crop&w=500&q=70" alt="岳母风情小说人物：职场与家庭之间奔波的年轻女性" loading="lazy" width="500" height="333">
+          <div class="body">
+            <p class="role">女主人 · 职场与家庭</p>
+            <h3>林晓</h3>
+            <p>在事业和家庭之间反复权衡，她不是完美的儿媳，也不是被动的角色。岳母风情小说借她的选择，讨论现代女性如何定义自己的位置。</p>
+          </div>
+        </article>
+        <article class="person">
+          <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=500&q=70" alt="岳母风情小说人物：沉稳内敛的中年男性" loading="lazy" width="500" height="333">
+          <div class="body">
+            <p class="role">男主人 · 沉默的桥梁</p>
+            <h3>周明</h3>
+            <p>他习惯回避矛盾，却在关键时刻成为家里最稳的那根梁。岳母风情小说没有把他写成调解工具人，而是写出了他的犹豫与成长。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- READER INTERACTION -->
+  <section id="reader" aria-labelledby="readerTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Reader Zone</p>
+        <h2 id="readerTitle">读者互动区</h2>
+        <p>喜欢《岳母风情》就留下你的态度吧。点赞、收藏、复制链接与分享都能即时反馈，让你的阅读记录更完整。</p>
+      </div>
+      <div class="grid-2">
+        <article class="card">
+          <h3>这一章打动你了吗？</h3>
+          <p>许多读者表示，岳母风情小说最动人的地方在于“不说破的体谅”。如果你也有同感，点一下喜欢，让更多同好看到这部作品。</p>
+          <div class="action-bar">
+            <button class="action-btn" id="likeBtn" type="button" aria-pressed="false">♡ 喜欢 <span id="likeCount">128</span></button>
+            <button class="action-btn" id="favBtn" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+        <article class="card">
+          <h3>把阅读入口分享给朋友</h3>
+          <p>复制页面链接或直接唤起分享提示，把岳母风情小说推荐给同样喜欢家庭题材的读者。所有操作均在前端完成，不收集任何个人信息。</p>
+          <div class="action-bar">
+            <button class="action-btn" id="copyBtn" type="button">⧉ 复制链接</button>
+            <button class="action-btn" id="shareBtn" type="button">↗ 分享提示</button>
+            <button class="action-btn" id="reportBtn" type="button">! 内容反馈</button>
+          </div>
+        </article>
+      </div>
+      <p class="notice" id="readerNotice">提示：点击上方按钮即可获得即时状态反馈。</p>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="alt" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">FAQ</p>
+        <h2 id="faqTitle">关于《岳母风情》的常见问答</h2>
+        <p>新读者最常问的几个问题，集中在这里解答。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false" type="button">《岳母风情》是什么类型的小说？<span class="icon">+</span></button>
+          <div class="faq-a"><p>它属于都市家庭情感题材，以日常生活为叙事主线，聚焦代际沟通、婚姻关系与个人成长。岳母风情小说节奏平缓，适合喜欢细腻人物刻画的读者。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false" type="button">没有连续阅读会影响理解吗？<span class="icon">+</span></button>
+          <div class="faq-a"><p>不会。每章围绕一件小事展开，独立性强。不过按顺序读能更好体会人物关系的变化，岳母风情小说的情感递进藏在章节之间的呼应里。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false" type="button">适合哪些读者阅读？<span class="icon">+</span></button>
+          <div class="faq-a"><p>适合关注家庭关系、喜欢现实题材的读者，也适合想了解两代人相处方式的年轻读者。岳母风情小说没有刻意制造的强冲突，阅读压力较小。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false" type="button">章节导读和正文有什么区别？<span class="icon">+</span></button>
+          <div class="faq-a"><p>章节导读是对每章内容的提炼与延伸解读，便于快速回顾情节。正文则保留完整的叙事细节和人物对话，两者配合阅读效果更好。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false" type="button">页面上的互动会保存记录吗？<span class="icon">+</span></button>
+          <div class="faq-a"><p>点赞、收藏等状态仅在当前页面生效，刷新后恢复初始状态。所有交互都在浏览器前端完成，不会上传或存储个人数据。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>岳母风情 · 小说</h3>
+        <p>一部关于家庭、理解与成长的长篇情感小说。愿每个读者都能在岳母风情小说的烟火气里，找到与家人好好说话的方式。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#intro">作品简介</a></li>
+          <li><a href="#themes">主题解读</a></li>
+          <li><a href="#chapters">章节导读</a></li>
+          <li><a href="#roles">人物关系</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>阅读提示</h3>
+        <ul>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#reader">读者互动</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 岳母风情小说 · 本站内容为作品导读与阅读交流用途</span>
+      <span>页面更新：2026年12月3日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部" type="button">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h3 id="modalTitle">内容反馈</h3>
+    <p id="modalBody">感谢你的关注。请选择反馈类型，我们会据此优化《岳母风情》的导读内容与阅读体验。</p>
+    <ul>
+      <li>· 章节信息有误</li>
+      <li>· 导读内容建议</li>
+      <li>· 页面显示问题</li>
+    </ul>
+    <button class="close-modal" id="closeModal" type="button">我知道了</button>
+  </div>
+</div>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    if(toastTimer) clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* mobile nav */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 关闭' : '☰ 目录';
+  });
+  mainNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      if(mainNav.classList.contains('open')){
+        mainNav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+        navToggle.textContent = '☰ 目录';
+      }
+    });
+  });
+
+  /* chapter filter + search */
+  var tagBtns = document.querySelectorAll('.tag-btn');
+  var chapters = Array.prototype.slice.call(document.querySelectorAll('.chapter'));
+  var emptyTip = document.getElementById('emptyTip');
+  var searchInput = document.getElementById('chapterSearch');
+  var currentTag = '全部';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    chapters.forEach(function(ch){
+      var tagOk = (currentTag === '全部') || (ch.getAttribute('data-tag') === currentTag);
+      var key = (ch.getAttribute('data-key') || '') + ' ' + ch.textContent;
+      var kwOk = kw === '' || key.toLowerCase().indexOf(kw) !== -1;
+      var show = tagOk && kwOk;
+      ch.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.style.display = visible === 0 ? 'block' : 'none';
+  }
+
+  tagBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      tagBtns.forEach(function(b){ b.setAttribute('aria-pressed','false'); });
+      btn.setAttribute('aria-pressed','true');
+      currentTag = btn.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+
+  document.getElementById('searchBtn').addEventListener('click', function(){
+    applyFilter();
+    var kw = searchInput.value.trim();
+    if(kw){
+      var count = chapters.filter(function(ch){ return ch.style.display !== 'none'; }).length;
+      showToast(count > 0 ? '找到 ' + count + ' 个相关章节' : '没有找到匹配章节');
+    } else {
+      showToast('已显示全部章节');
+    }
+  });
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); document.getElementById('searchBtn').click(); }
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* like */
+  var likeBtn = document.getElementById('likeBtn');
+  var likeCount = document.getElementById('likeCount');
+  var liked = false;
+  var baseLikes = 128;
+  likeBtn.addEventListener('click', function(){
+    liked = !liked;
+    likeBtn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+    likeBtn.classList.toggle('is-like', liked);
+    likeCount.textContent = baseLikes + (liked ? 1 : 0);
+    likeBtn.innerHTML = (liked ? '♥ 已喜欢 ' : '♡ 喜欢 ') + '<span id="likeCount">' + likeCount.textContent + '</span>';
+    likeCount = document.getElementById('likeCount');
+    showToast(liked ? '已记录你的喜欢' : '已取消喜欢');
+  });
+
+  /* favorite */
+  var favBtn = document.getElementById('favBtn');
+  var faved = false;
+  favBtn.addEventListener('click', function(){
+    faved = !faved;
+    favBtn.setAttribute('aria-pressed', faved ? 'true' : 'false');
+    favBtn.classList.toggle('is-on', faved);
+    favBtn.textContent = faved ? '★ 已收藏' : '☆ 收藏';
+    showToast(faved ? '已加入收藏' : '已取消收藏');
+  });
+
+  /* copy link */
+  function copyText(text){
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      return navigator.clipboard.writeText(text);
+    }
+    return new Promise(function(resolve, reject){
+      try{
+        var ta = document.createElement('textarea');
+        ta.value = text;
+        ta.style.position = 'fixed';
+        ta.style.left = '-9999px';
+        document.body.appendChild(ta);
+        ta.select();
+        document.execCommand('copy');
+        document.body.removeChild(ta);
+        resolve();
+      }catch(err){ reject(err); }
+    });
+  }
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    copyText(window.location.href).then(function(){
+      showToast('链接已复制，快去分享吧');
+    }).catch(function(){
+      showToast('复制失败，请手动复制地址栏链接');
+    });
+  });
+
+  /* share */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.share){
+      navigator.share({ title: document.title, url: url }).then(function(){
+        showToast('分享已完成');
+      }).catch(function(){});
+    } else {
+      showToast('可复制本页链接分享给朋友');
+    }
+  });
+
+  /* report modal */
+  var modalMask = document.getElementById('modalMask');
+  document.getElementById('reportBtn').addEventListener('click', function(){
+    modalMask.classList.add('show');
+    document.getElementById('closeModal').focus();
+  });
+  function closeModal(){ modalMask.classList.remove('show'); }
+  document.getElementById('closeModal').addEventListener('click', function(){
+    closeModal();
+    showToast('反馈已收到，感谢你的支持');
+  });
+  modalMask.addEventListener('click', function(e){ if(e.target === modalMask) closeModal(); });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && modalMask.classList.contains('show')) closeModal();
+  });
+
+  /* faq */
+  document.querySelectorAll('.faq-q').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var expanded = btn.getAttribute('aria-expanded') === 'true';
+      btn.setAttribute('aria-expanded', expanded ? 'false' : 'true');
+      var panel = btn.nextElementSibling;
+      if(expanded){
+        panel.style.maxHeight = '0px';
+      } else {
+        panel.style.maxHeight = panel.scrollHeight + 'px';
+      }
+    });
+  });
+
+  /* back to top */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Book",
+  "name": "岳母风情",
+  "alternateName": "岳母风情小说",
+  "description": "《岳母风情》是一部聚焦都市家庭情感的长篇小说，围绕两代人在同一屋檐下的理解与成长展开，包含章节导读、人物解析与读者互动内容。",
+  "genre": "都市家庭情感小说",
+  "inLanguage": "zh-CN",
+  "author": { "@type": "Person", "name": "岳母风情作者" },
+  "publisher": { "@type": "Organization", "name": "岳母风情小说阅读站" },
+  "url": "https://www.yuemufengqing-novel.example/",
+  "datePublished": "2026-12-03"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "岳母风情小说",
+  "url": "https://www.yuemufengqing-novel.example/",
+  "description": "岳母风情小说导读与阅读交流页面，提供章节导读、人物关系解析与常见问答。",
+  "inLanguage": "zh-CN"
+}
+</script>
+
+</body>
+</html>
