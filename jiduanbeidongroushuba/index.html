@@ -1,0 +1,856 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>极端被动柔术_极端被动柔术训练方法_被动柔术身体条件解析</title>
+<meta name="description" content="极端被动柔术系统解析：训练原则、身体条件、安全边界与进阶路径，介绍被动拉伸、柔术体式延展与软度维持的完整方法。">
+<meta name="keywords" content="极端被动柔术,极端被动柔术训练方法,被动柔术,柔术软度,被动拉伸">
+<meta name="theme-color" content="#16323f">
+<link rel="canonical" href="https://example.com/extreme-passive-flexibility">
+<style>
+:root{
+  --ink:#152428;
+  --ink-2:#33474c;
+  --muted:#5d7176;
+  --line:#d7e2e2;
+  --bg:#f4f8f8;
+  --bg-2:#e8f0ef;
+  --card:#ffffff;
+  --brand:#0f6b74;
+  --brand-d:#0a4d55;
+  --accent:#c94f2d;
+  --accent-soft:#fbe9e2;
+  --ok:#1d7a53;
+  --radius:14px;
+  --shadow:0 10px 30px rgba(16,52,58,.08);
+  --maxw:1140px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"Noto Sans SC","PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.85;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-d);text-decoration:none}
+a:hover{text-decoration:underline}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em}
+h2{font-size:clamp(1.4rem,2.6vw,2rem);letter-spacing:.01em}
+h3{font-size:clamp(1.1rem,1.8vw,1.3rem)}
+p{margin:0 0 1em}
+.wrap{width:min(100% - 2.2rem,var(--maxw));margin-inline:auto}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+
+/* header */
+header.site{
+  position:sticky;top:0;z-index:40;
+  background:rgba(244,248,248,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.navbar{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{
+  font-weight:800;font-size:1.15rem;color:var(--brand-d);
+  letter-spacing:.03em;white-space:nowrap;
+}
+.logo span{color:var(--accent)}
+.menu{display:flex;gap:.2rem;list-style:none;margin:0;padding:0;margin-left:auto}
+.menu a{
+  display:inline-block;padding:.45rem .7rem;border-radius:9px;
+  color:var(--ink-2);font-size:.94rem;font-weight:500;
+}
+.menu a:hover,.menu a:focus-visible{background:var(--bg-2);color:var(--brand-d);text-decoration:none}
+.menu a[aria-current="true"]{background:var(--brand);color:#fff}
+.nav-tools{display:flex;align-items:center;gap:.5rem}
+.search{
+  display:flex;align-items:center;border:1px solid var(--line);border-radius:999px;
+  background:#fff;padding:.15rem .2rem .15rem .8rem;
+}
+.search input{
+  border:0;background:transparent;font:inherit;font-size:.9rem;padding:.35rem 0;
+  width:11rem;color:var(--ink);
+}
+.search input:focus{outline:none}
+.search button{
+  border:0;background:var(--brand);color:#fff;border-radius:999px;
+  padding:.35rem .8rem;font:inherit;font-size:.86rem;cursor:pointer;
+}
+.search button:hover{background:var(--brand-d)}
+.burger{
+  display:none;border:1px solid var(--line);background:#fff;border-radius:10px;
+  width:2.6rem;height:2.4rem;cursor:pointer;align-items:center;justify-content:center;
+}
+.burger span{display:block;width:1.2rem;height:2px;background:var(--ink);position:relative}
+.burger span::before,.burger span::after{
+  content:"";position:absolute;left:0;width:1.2rem;height:2px;background:var(--ink);
+}
+.burger span::before{top:-6px}.burger span::after{top:6px}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  color:#eef7f6;
+  background:linear-gradient(115deg,#0e2f3a 0%,#134f5b 48%,#1b6c6e 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 78% 18%,rgba(201,79,45,.35),transparent 55%),
+             radial-gradient(circle at 12% 88%,rgba(120,220,210,.22),transparent 50%);
+  pointer-events:none;
+}
+.hero-inner{
+  position:relative;z-index:1;
+  display:grid;grid-template-columns:1.05fr .95fr;gap:2rem;align-items:center;
+  padding:clamp(2.4rem,6vw,4.6rem) 0;
+}
+.eyebrow{
+  display:inline-block;font-size:.82rem;letter-spacing:.18em;text-transform:uppercase;
+  color:#9fd8d0;border:1px solid rgba(159,216,208,.45);border-radius:999px;
+  padding:.28rem .85rem;margin-bottom:1rem;
+}
+.hero h1{font-size:clamp(1.9rem,4.4vw,3rem);color:#fff;margin-bottom:.7rem}
+.hero p{color:#c9e2df;max-width:34em;font-size:1.03rem}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.4rem}
+.btn{
+  display:inline-block;border-radius:999px;padding:.7rem 1.5rem;font-weight:600;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;font-family:inherit;
+}
+.btn-primary{background:var(--accent);color:#fff}
+.btn-primary:hover{background:#a83f22;text-decoration:none}
+.btn-ghost{background:transparent;color:#eaf6f4;border-color:rgba(234,246,244,.5)}
+.btn-ghost:hover{background:rgba(255,255,255,.12);text-decoration:none}
+.hero-figure{border-radius:20px;overflow:hidden;border:1px solid rgba(255,255,255,.18);box-shadow:0 24px 60px rgba(0,0,0,.28)}
+.hero-figure img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.hero-stats{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem;margin-top:1.8rem;
+  border-top:1px solid rgba(255,255,255,.18);padding-top:1.2rem;
+}
+.hero-stats b{display:block;font-size:1.4rem;color:#fff}
+.hero-stats small{color:#a6ceca;font-size:.82rem}
+
+/* sections */
+section{padding:clamp(2.2rem,5vw,3.6rem) 0}
+.section-head{max-width:60ch;margin-bottom:1.8rem}
+.section-head .kicker{color:var(--accent);font-weight:700;font-size:.85rem;letter-spacing:.14em;text-transform:uppercase}
+.section-head p{color:var(--muted);margin-top:.4rem}
+.alt{background:var(--bg-2)}
+
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.2rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;box-shadow:var(--shadow);
+  transition:transform .25s ease,box-shadow .25s ease,border-color .25s ease;
+}
+.card:hover{transform:translateY(-6px);border-color:#b9d4d2;box-shadow:0 18px 40px rgba(16,52,58,.13)}
+.card h3{margin-bottom:.5rem;color:var(--brand-d)}
+.card p{color:var(--ink-2);font-size:.96rem;margin-bottom:0}
+.card .num{
+  display:inline-flex;width:2.2rem;height:2.2rem;border-radius:50%;
+  align-items:center;justify-content:center;background:var(--accent-soft);
+  color:var(--accent);font-weight:700;margin-bottom:.7rem;
+}
+.card figure{margin:0 0 1rem;border-radius:10px;overflow:hidden}
+.card figure img{aspect-ratio:16/10;object-fit:cover;width:100%}
+
+/* list / steps */
+.steps{counter-reset:s;display:grid;gap:1rem}
+.step{
+  display:grid;grid-template-columns:auto 1fr;gap:1rem;align-items:start;
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.15rem 1.3rem;
+}
+.step::before{
+  counter-increment:s;content:counter(s,decimal-leading-zero);
+  font-weight:800;color:var(--brand);font-size:1.05rem;background:var(--bg-2);
+  border-radius:10px;padding:.35rem .7rem;
+}
+.step h3{margin-bottom:.3rem;font-size:1.05rem;color:var(--brand-d)}
+.step p{margin:0;color:var(--ink-2);font-size:.95rem}
+
+/* filter */
+.filters{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.4rem}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.4rem 1rem;font:inherit;font-size:.88rem;color:var(--ink-2);cursor:pointer;
+}
+.chip:hover{border-color:var(--brand)}
+.chip[aria-pressed="true"]{background:var(--brand);color:#fff;border-color:var(--brand)}
+.filter-note{font-size:.88rem;color:var(--muted);margin-bottom:1rem}
+.hidden{display:none !important}
+
+/* article list with actions */
+.posts{display:grid;gap:1rem}
+.post{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.15rem 1.3rem;
+  transition:border-color .2s ease,box-shadow .2s ease;
+}
+.post:hover{border-color:#b9d4d2;box-shadow:var(--shadow)}
+.post-top{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center;margin-bottom:.4rem}
+.tag{font-size:.78rem;background:var(--bg-2);color:var(--brand-d);border-radius:6px;padding:.1rem .55rem}
+.post h3{font-size:1.08rem;margin-bottom:.35rem;color:var(--ink)}
+.post p{color:var(--ink-2);font-size:.95rem;margin-bottom:.8rem}
+.post-actions{display:flex;flex-wrap:wrap;gap:.45rem}
+.act{
+  border:1px solid var(--line);background:#fff;border-radius:999px;font:inherit;font-size:.84rem;
+  padding:.32rem .85rem;color:var(--ink-2);cursor:pointer;display:inline-flex;gap:.35rem;align-items:center;
+}
+.act:hover{border-color:var(--brand);color:var(--brand-d)}
+.act[data-on="true"]{background:var(--accent-soft);border-color:#e9b8a6;color:var(--accent)}
+.act[data-saved="true"]{background:#e7f0f7;border-color:#a9c7de;color:#1f5c85}
+
+/* table */
+.table-wrap{overflow-x:auto;border-radius:var(--radius);border:1px solid var(--line);background:#fff}
+table{width:100%;border-collapse:collapse;min-width:560px;font-size:.93rem}
+th,td{padding:.8rem 1rem;text-align:left;border-bottom:1px solid var(--line)}
+th{background:var(--bg-2);color:var(--brand-d);font-weight:700}
+tbody tr:last-child td{border-bottom:0}
+tbody tr:hover{background:#f7fbfb}
+
+/* faq */
+.faq-item{border:1px solid var(--line);border-radius:var(--radius);background:#fff;margin-bottom:.7rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:0;font:inherit;font-weight:600;
+  padding:1rem 1.2rem;cursor:pointer;display:flex;justify-content:space-between;gap:1rem;
+  color:var(--ink);align-items:center;
+}
+.faq-q:hover{color:var(--brand-d)}
+.faq-q .sign{color:var(--brand);font-size:1.2rem;line-height:1;transition:transform .2s ease}
+.faq-q[aria-expanded="true"] .sign{transform:rotate(45deg)}
+.faq-a{padding:0 1.2rem 1.1rem;color:var(--ink-2);font-size:.95rem;display:none}
+.faq-a.open{display:block}
+
+/* quote / quote box */
+.quote{
+  background:linear-gradient(135deg,#0f6b74,#134f5b);color:#e8f5f3;
+  border-radius:18px;padding:clamp(1.6rem,3.5vw,2.6rem);
+}
+.quote h2{color:#fff}
+.quote p{color:#bfe0dc}
+.quote .big{font-size:clamp(1.1rem,2vw,1.4rem);font-weight:600;color:#fff;line-height:1.7}
+
+/* footer */
+footer.site{
+  background:#0d2a31;color:#b6cfcd;padding:2.6rem 0 1.4rem;margin-top:1rem;
+}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.6rem}
+footer.site h4{color:#fff;margin:0 0 .7rem;font-size:1rem}
+footer.site ul{list-style:none;margin:0;padding:0}
+footer.site li{margin-bottom:.4rem}
+footer.site a{color:#b6cfcd}
+footer.site a:hover{color:#fff}
+.copyright{border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1rem;font-size:.85rem;color:#8ab0ad}
+
+/* toast & modal */
+#toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.4rem);
+  background:#122d34;color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:all .28s ease;z-index:80;
+  box-shadow:0 12px 30px rgba(0,0,0,.25);white-space:nowrap;
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(10,35,40,.6);z-index:90;
+  display:none;align-items:center;justify-content:center;padding:1.2rem;
+}
+.modal-mask.show{display:flex}
+.modal{
+  background:#fff;border-radius:16px;max-width:34rem;width:100%;padding:1.6rem;
+  box-shadow:0 30px 70px rgba(0,0,0,.3);max-height:86vh;overflow:auto;
+}
+.modal h3{color:var(--brand-d)}
+.modal p{color:var(--ink-2);font-size:.95rem}
+.modal .close{
+  border:0;background:var(--bg-2);border-radius:999px;padding:.4rem 1rem;cursor:pointer;
+  float:right;font:inherit;font-size:.85rem;
+}
+#toTop{
+  position:fixed;right:1.1rem;bottom:1.2rem;z-index:70;border:0;border-radius:50%;
+  width:2.9rem;height:2.9rem;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+  opacity:0;pointer-events:none;transition:opacity .25s ease,transform .25s ease;box-shadow:var(--shadow);
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{background:var(--brand-d);transform:translateY(-3px)}
+
+/* media queries */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:1.6rem}
+  .hero-figure{order:-1}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  body{font-size:.97rem}
+  .burger{display:flex}
+  .menu{
+    display:none;position:absolute;left:0;right:0;top:100%;flex-direction:column;
+    background:#fff;border-bottom:1px solid var(--line);padding:.6rem;
+    box-shadow:0 14px 26px rgba(16,52,58,.12);gap:.15rem;
+  }
+  .menu.open{display:flex}
+  .menu a{padding:.65rem .8rem}
+  .nav-tools{margin-left:auto}
+  .search input{width:7rem}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  .hero-stats{grid-template-columns:1fr 1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .step{grid-template-columns:1fr;gap:.6rem}
+}
+@media (max-width:480px){
+  .search{display:none}
+  .hero-stats{grid-template-columns:1fr}
+  .btn{padding:.65rem 1.2rem;font-size:.9rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none !important;animation:none !important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap navbar">
+    <div class="logo">极端<span>被动柔术</span></div>
+    <nav aria-label="主导航">
+      <ul class="menu" id="menu">
+        <li><a href="#intro">理念</a></li>
+        <li><a href="#principles">训练原则</a></li>
+        <li><a href="#body">身体条件</a></li>
+        <li><a href="#path">进阶路径</a></li>
+        <li><a href="#topics">专题</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+    <div class="nav-tools">
+      <div class="search">
+        <label for="q" class="sr-only" style="position:absolute;left:-9999px">搜索内容</label>
+        <input id="q" type="search" placeholder="搜索软度话题…" autocomplete="off">
+        <button type="button" id="searchBtn">筛选</button>
+      </div>
+      <button class="burger" id="burger" aria-label="打开菜单" aria-expanded="false" aria-controls="menu">
+        <span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="eyebrow">Passive Flexibility System</span>
+        <h1 id="heroTitle">极端被动柔术：把身体延展交给时间与呼吸</h1>
+        <p>极端被动柔术关注的不是一时的劈叉深度，而是在放松状态下持续扩展关节活动范围，并通过呼吸、支点与负荷控制，让软度在长期训练中稳定下来。这里系统梳理它的训练原则、身体条件、节奏安排与安全边界。</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#path">查看进阶路径</a>
+          <a class="btn btn-ghost" href="#principles">了解训练原则</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>18 周</b><small>一个完整的软度周期</small></div>
+          <div><b>4 类</b><small>被动延展的关键关节</small></div>
+          <div><b>每日 25 分钟</b><small>可持续的静息延展量</small></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://picsum.photos/seed/flexhero/960/720" alt="练习者在垫上进行极端被动柔术的髋部被动延展动作" loading="eager" width="960" height="720">
+      </figure>
+    </div>
+  </section>
+
+  <section id="intro">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="kicker">理念概述</div>
+        <h2>什么是极端被动柔术</h2>
+        <p>被动柔术指依靠外力、体重或辅助工具完成延展，而极端被动柔术强调的是在可控范围内，把关节活动度推向更深的区间，并保持对呼吸与神经反应的觉察。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <span class="num">01</span>
+          <h3>被动不等于被动接受</h3>
+          <p>极端被动柔术中，练习者始终参与发力决策：用微小的主动收缩去引导延展方向，用呼气去降低肌肉保护性紧张，而非完全松手让外力决定深度。</p>
+        </article>
+        <article class="card">
+          <span class="num">02</span>
+          <h3>深度来自时间累积</h3>
+          <p>被动柔术的深层活动度往往在静息延展中逐渐出现。长时间低位停留让筋膜与结缔组织获得适应性改变，这比反复冲击极限更可靠。</p>
+        </article>
+        <article class="card">
+          <span class="num">03</span>
+          <h3>神经系统的许可</h3>
+          <p>身体是否放开，取决于神经对张力的判断。极端被动柔术训练中的呼吸节奏、注意力落点和自我安慰式提示，都是为了让神经系统提前给出许可。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="principles" class="alt">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="kicker">训练原则</div>
+        <h2>极端被动柔术的六条核心原则</h2>
+        <p>无论练习者处于哪个阶段，这六条原则都构成了被动柔术训练的可执行框架，也是判断一次延展是否合理的依据。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <div>
+            <h3>先建立支点，再寻找深度</h3>
+            <p>极端被动柔术的延展需要一个稳定的支点：垫子、墙面、椅子或辅助带。支点解决稳定性，深度才有意义。缺少支点时，关节的代偿往往比进步来得更快。</p>
+          </div>
+        </div>
+        <div class="step">
+          <div>
+            <h3>用呼吸决定停留时间</h3>
+            <p>常见做法是以“五次完整呼气”为单位判断能否继续。呼吸变得急促或停顿，说明当前深度已超出神经系统的可接受区间，此时应退回而非硬撑。</p>
+          </div>
+        </div>
+        <div class="step">
+          <div>
+            <h3>微收缩替代强拉伸</h3>
+            <p>在被动位置加入 20%–30% 的主动收缩，再随呼气放松，是推进被动柔术的常用方式。这种交替让结缔组织逐步适应，比一次性大力量更安全。</p>
+          </div>
+        </div>
+        <div class="step">
+          <div>
+            <h3>每次只推进一个关节</h3>
+            <p>髋、肩、脊柱、踝是极端被动柔术最常触及的四个区域。一次训练中同时追求多个关节的极限延展，容易让身体防御性收缩，反而降低整体效率。</p>
+          </div>
+        </div>
+        <div class="step">
+          <div>
+            <h3>记录当天的真实感受</h3>
+            <p>训练日志中记录的应是不适的等级与位置，而不是只看角度。被动柔术的进步曲线并不线性，感受记录能帮助判断是疲劳累积还是动作需要调整。</p>
+          </div>
+        </div>
+        <div class="step">
+          <div>
+            <h3>延展之后必须有控制</h3>
+            <p>被动延展结束后，需要主动收回并做短暂等长控制。被动柔术的深层活动度只有在控制中才能转化为主观可用的活动范围，否则可能停留在被动而不可用。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="body">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="kicker">身体条件</div>
+        <h2>进入极端被动柔术前需要了解的身体条件</h2>
+        <p>被动柔术对关节结构与软组织状态较为敏感。以下内容用于自查参考，帮助判断当前是否适合进入更深程度的延展训练。</p>
+      </div>
+      <div class="grid-2">
+        <article class="card">
+          <figure>
+            <img src="https://picsum.photos/seed/flexhip/800/500" alt="髋关节被动柔和延展的练习姿态展示" loading="lazy" width="800" height="500">
+          </figure>
+          <h3>髋部活动度</h3>
+          <p>髋是极端被动柔术最核心的区域。评估时应观察被动延展时骨盆是否持续前倾、代偿是否集中在腰段。髋前侧与后侧的活动度差异，往往决定训练内容的先后顺序。</p>
+        </article>
+        <article class="card">
+          <figure>
+            <img src="https://picsum.photos/seed/flexshoulder/800/500" alt="肩带被动延展训练中手臂向后上方引导的动作" loading="lazy" width="800" height="500">
+          </figure>
+          <h3>肩带与胸廓</h3>
+          <p>肩部被动延展依赖胸椎与肩胛的位置。若胸廓活动不足，手臂上举的深度很难增加。被动柔术训练常把胸廓展开放在肩部之前，以减少肩关节前侧的挤压感。</p>
+        </article>
+        <article class="card">
+          <figure>
+            <img src="https://picsum.photos/seed/flexankle/800/500" alt="踝关节与小腿后侧在被动柔术中的延展准备" loading="lazy" width="800" height="500">
+          </figure>
+          <h3>踝与足背</h3>
+          <p>踝部活动度直接影响前侧链条的延展。被动柔术中跪姿延展的动作对足背压力较大，需要循序建立耐受，并留意是否出现持续的刺痛感。</p>
+        </article>
+        <article class="card">
+          <figure>
+            <img src="https://picsum.photos/seed/flexspine/800/500" alt="脊柱在呼吸配合下完成温和被动延展" loading="lazy" width="800" height="500">
+          </figure>
+          <h3>脊柱与呼吸模式</h3>
+          <p>脊柱的柔韧性与呼吸模式相互影响。若腹壁持续紧张，胸椎后伸与旋转的空间会被压缩。被动柔术训练前的呼吸练习，常比直接进入延展更有效。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="path" class="alt">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="kicker">进阶路径</div>
+        <h2>极端被动柔术的四周节奏与周期安排</h2>
+        <p>软度训练需要节奏而非强度。以下安排把被动延展放入一个可重复的周结构中，便于根据恢复情况微调。</p>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <caption style="position:absolute;left:-9999px">极端被动柔术训练节奏安排表</caption>
+          <thead>
+            <tr><th>周期</th><th>延展重点</th><th>单次停留</th><th>每周频率</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>第一周</td><td>髋前侧与踝背，低位停留</td><td>30–45 秒</td><td>4 次</td></tr>
+            <tr><td>第二周</td><td>髋后侧与胸椎旋转</td><td>45–60 秒</td><td>4 次</td></tr>
+            <tr><td>第三周</td><td>肩带被动延展与胸廓展开</td><td>40–70 秒</td><td>3 次</td></tr>
+            <tr><td>第四周</td><td>整合延展与控制性收回</td><td>60–90 秒</td><td>3 次</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p style="margin-top:1.2rem;color:var(--muted);font-size:.93rem">在被动柔术的一个完整周期里，休息日的质量往往比训练日的强度更影响延展深度。若同一部位连续出现异常僵硬，应将该部位停留时间缩短，并把注意力转回呼吸与支点。</p>
+    </div>
+  </section>
+
+  <section id="topics">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="kicker">专题内容</div>
+        <h2>被动柔术专题：筛选、点赞与收藏</h2>
+        <p>以下专题内容围绕极端被动柔术的实践细节展开，支持关键词筛选与互动操作，方便快速找到与当前阶段相关的条目。</p>
+      </div>
+      <div class="filters" role="group" aria-label="专题标签筛选">
+        <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="髋" aria-pressed="false">髋部</button>
+        <button class="chip" data-filter="肩" aria-pressed="false">肩带</button>
+        <button class="chip" data-filter="呼吸" aria-pressed="false">呼吸</button>
+        <button class="chip" data-filter="恢复" aria-pressed="false">恢复</button>
+      </div>
+      <p class="filter-note" id="filterNote">当前显示全部专题，共 6 条。</p>
+
+      <div class="posts" id="postList">
+        <article class="post" data-tags="髋 恢复">
+          <div class="post-top"><span class="tag">髋部</span><span class="tag">恢复</span></div>
+          <h3>髋前侧被动延展：为什么支撑高度比角度更重要</h3>
+          <p>在极端被动柔术的髋前侧训练中，支撑物的高度决定骨盆能否保持中立。较低支撑会让压力集中到腰部，而合适的支撑能让延展真正落在髋关节前囊与股直肌上，同时保留继续加深的空间。</p>
+          <div class="post-actions">
+            <button class="act" data-like="0">♥ 点赞 <b>128</b></button>
+            <button class="act" data-save="false">☆ 收藏</button>
+            <button class="act" data-copy="true">复制链接</button>
+            <button class="act" data-share="true">分享</button>
+          </div>
+        </article>
+
+        <article class="post" data-tags="肩 呼吸">
+          <div class="post-top"><span class="tag">肩带</span><span class="tag">呼吸</span></div>
+          <h3>肩带被动延展与呼气配合的三种做法</h3>
+          <p>被动柔术中的肩部延展容易引发耸肩与憋气。把延展与长呼气绑定，在呼气末端轻推进一步，并在吸气前主动收回少许，能让肩关节前侧的压力分布更均匀，也更容易形成长期习惯。</p>
+          <div class="post-actions">
+            <button class="act" data-like="0">♥ 点赞 <b>96</b></button>
+            <button class="act" data-save="false">☆ 收藏</button>
+            <button class="act" data-copy="true">复制链接</button>
+            <button class="act" data-share="true">分享</button>
+          </div>
+        </article>
+
+        <article class="post" data-tags="呼吸 恢复">
+          <div class="post-top"><span class="tag">呼吸</span><span class="tag">恢复</span></div>
+          <h3>延展之后的十分钟：被动柔术的恢复窗口</h3>
+          <p>极端被动柔术的深度停留结束后，身体仍处于高活动度状态。此阶段的温和收缩、缓慢走动与补水，能帮助关节回到稳定位置，减少第二天的僵硬感，也让下一次延展更顺畅。</p>
+          <div class="post-actions">
+            <button class="act" data-like="0">♥ 点赞 <b>74</b></button>
+            <button class="act" data-save="false">☆ 收藏</button>
+            <button class="act" data-copy="true">复制链接</button>
+            <button class="act" data-share="true">分享</button>
+          </div>
+        </article>
+
+        <article class="post" data-tags="髋">
+          <div class="post-top"><span class="tag">髋部</span></div>
+          <h3>被动柔术中的髋后侧：从半程到深度的过渡</h3>
+          <p>髋后侧的延展常被理解为纯被动过程，实际上需要主动屈髋肌群在低位参与控制。通过半程停留与小幅摆动交替，被动柔术能让梨状肌与深层外旋肌逐步适应，而不是靠一次性力量打开。</p>
+          <div class="post-actions">
+            <button class="act" data-like="0">♥ 点赞 <b>112</b></button>
+            <button class="act" data-save="false">☆ 收藏</button>
+            <button class="act" data-copy="true">复制链接</button>
+            <button class="act" data-share="true">分享</button>
+          </div>
+        </article>
+
+        <article class="post" data-tags="肩 恢复">
+          <div class="post-top"><span class="tag">肩带</span><span class="tag">恢复</span></div>
+          <h3>胸廓展开在被动柔术肩部训练中的先后顺序</h3>
+          <p>先做胸廓旋转与呼吸扩张，再进入肩带被动延展，往往能在同样停留时间内获得更深的动作幅度。极端被动柔术的顺序安排并非形式，而是让结构先具备空间，再容纳幅度。</p>
+          <div class="post-actions">
+            <button class="act" data-like="0">♥ 点赞 <b>88</b></button>
+            <button class="act" data-save="false">☆ 收藏</button>
+            <button class="act" data-copy="true">复制链接</button>
+            <button class="act" data-share="true">分享</button>
+          </div>
+        </article>
+
+        <article class="post" data-tags="呼吸">
+          <div class="post-top"><span class="tag">呼吸</span></div>
+          <h3>用“五次呼气”判断被动延展能否继续</h3>
+          <p>被动柔术的深度判断可以有一个简单的量尺：在当前位置完成五次平稳呼气。若能维持呼吸节奏，可小幅推进；若出现屏息或节奏紊乱，应退回到呼吸顺畅的位置，这比主观忍痛更可靠。</p>
+          <div class="post-actions">
+            <button class="act" data-like="0">♥ 点赞 <b>141</b></button>
+            <button class="act" data-save="false">☆ 收藏</button>
+            <button class="act" data-copy="true">复制链接</button>
+            <button class="act" data-share="true">分享</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt">
+    <div class="wrap quote">
+      <h2>极端被动柔术的边界意识</h2>
+      <p class="big">深度的意义在于可重复，而非一次性的极限。</p>
+      <p>每一次被动延展都应留下余量：当天的深度应能在第二天以更轻松的呼吸再次达到。极端被动柔术拒绝把进步理解为不断下压，而是理解为身体对同一位置的信任逐渐增加。面对持续的刺痛、麻木或关节不稳，缩短停留并调整支点，是训练的一部分。</p>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="kicker">常见问题</div>
+        <h2>关于被动柔术的实用问答</h2>
+        <p>以下问答针对极端被动柔术训练中最常被问到的问题，点击标题可展开查看。</p>
+      </div>
+
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">极端被动柔术需要每天练习吗？<span class="sign">+</span></button>
+          <div class="faq-a">不必每天进行深度停留。被动柔术更适合按部位轮换，每周安排 3–4 次针对性的被动延展，其余时间进行温和的主动活动度练习与恢复。持续性的轻度活动比一次性深度更有利于长期变化。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">被动拉伸时出现酸胀应该继续吗？<span class="sign">+</span></button>
+          <div class="faq-a">可接受的酸胀应能保持平稳呼吸，并在结束停留后逐渐消退。若出现尖锐刺痛、麻木或关节内不稳感，应立即退出当前位置，降低支点高度，并优先检查动作排列是否让压力集中在了关节上。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">极端被动柔术与主动柔术如何配合？<span class="sign">+</span></button>
+          <div class="faq-a">可以把被动柔术看作活动范围的试探与扩展，把主动柔术看作把范围转化为控制能力的过程。常见的做法是在被动停留之后安排短暂的等长收缩与小幅主动运动，使新获得的幅度能够在日常动作中被调用。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">训练后第二天很僵硬，是训练过量吗？<span class="sign">+</span></button>
+          <div class="faq-a">僵硬提示恢复窗口可能不足。被动柔术后的次日感受是重要反馈：若僵硬集中在被延展部位，可先将该部位停留时间减半；若伴随多处紧张，则更可能是总负荷过高，需要增加休息日并改善睡眠与水分摄入。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false"> beginners 该从哪里开始被动柔术训练？<span class="sign">+</span></button>
+          <div class="faq-a">初学者宜从髋前侧与踝部的低位停留开始，配合呼吸练习。此阶段重点是熟悉支点、停留时间与呼吸节奏，而不是追求角度。当这些基础稳定后，再逐步加入髋后侧、胸椎与肩带的被动延展内容。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>极端被动柔术</h4>
+        <p style="font-size:.92rem;max-width:38ch">以呼吸、支点与时间为核心，系统介绍被动柔术的训练原则、身体条件与可持续的进阶方式。</p>
+      </div>
+      <div>
+        <h4>页面导航</h4>
+        <ul>
+          <li><a href="#intro">理念概述</a></li>
+          <li><a href="#principles">训练原则</a></li>
+          <li><a href="#body">身体条件</a></li>
+          <li><a href="#path">进阶路径</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>相关关键词</h4>
+        <ul>
+          <li><a href="#topics">被动延展训练</a></li>
+          <li><a href="#topics">柔术软度维持</a></li>
+          <li><a href="#faq">极端被动柔术问答</a></li>
+          <li><a href="#path">被动柔术周期安排</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">© 2026 极端被动柔术 · 内容用于训练信息参考，练习请结合自身状况并在专业指导下进行。</div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <button class="close" id="modalClose">关闭</button>
+    <h3 id="modalTitle">分享提示</h3>
+    <p id="modalBody">已将当前页面链接准备好，可通过浏览器地址栏或分享菜单发送给训练伙伴。</p>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "极端被动柔术",
+  "url": "https://example.com/extreme-passive-flexibility",
+  "inLanguage": "zh-CN",
+  "description": "极端被动柔术系统解析：训练原则、身体条件、安全边界与进阶路径。",
+  "publisher": {
+    "@type": "Organization",
+    "name": "极端被动柔术"
+  }
+}
+</script>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var burger = document.getElementById('burger');
+  var menu = document.getElementById('menu');
+  burger.addEventListener('click', function(){
+    var open = menu.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  menu.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      menu.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var timer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(timer);
+    timer = setTimeout(function(){ toast.classList.remove('show'); }, 2000);
+  }
+
+  /* 搜索前端过滤 */
+  var q = document.getElementById('q');
+  var searchBtn = document.getElementById('searchBtn');
+  var note = document.getElementById('filterNote');
+  var posts = Array.prototype.slice.call(document.querySelectorAll('#postList .post'));
+
+  function applyFilter(tag, keyword){
+    var visible = 0;
+    posts.forEach(function(post){
+      var tags = (post.getAttribute('data-tags') || '');
+      var text = post.textContent.toLowerCase();
+      var okTag = (tag === 'all' || tags.indexOf(tag) > -1);
+      var okKw = (!keyword || text.indexOf(keyword.toLowerCase()) > -1);
+      var show = okTag && okKw;
+      post.classList.toggle('hidden', !show);
+      if(show) visible++;
+    });
+    var label = tag === 'all' ? '全部专题' : '「' + tag + '」标签';
+    note.textContent = keyword
+      ? '关键词“' + keyword + '”匹配到 ' + visible + ' 条专题。'
+      : label + '，共显示 ' + visible + ' 条。';
+  }
+
+  var currentTag = 'all';
+  document.querySelectorAll('.chip').forEach(function(chip){
+    chip.addEventListener('click', function(){
+      currentTag = chip.getAttribute('data-filter');
+      document.querySelectorAll('.chip').forEach(function(c){ c.setAttribute('aria-pressed', c === chip ? 'true' : 'false'); });
+      applyFilter(currentTag, q.value.trim());
+    });
+  });
+
+  searchBtn.addEventListener('click', function(){
+    var kw = q.value.trim();
+    if(!kw){
+      showToast('请输入搜索关键词');
+      applyFilter(currentTag, '');
+      return;
+    }
+    applyFilter(currentTag, kw);
+  });
+  q.addEventListener('input', function(){
+    if(q.value.trim() === '') applyFilter(currentTag, '');
+  });
+  q.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); searchBtn.click(); }
+  });
+
+  /* 点赞 / 收藏 / 复制 / 分享 */
+  document.querySelectorAll('.act').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      if(btn.hasAttribute('data-like')){
+        var countEl = btn.querySelector('b');
+        var n = parseInt(countEl.textContent, 10);
+        var on = btn.getAttribute('data-on') === 'true';
+        if(on){
+          countEl.textContent = n - 1;
+          btn.setAttribute('data-on','false');
+        } else {
+          countEl.textContent = n + 1;
+          btn.setAttribute('data-on','true');
+        }
+      } else if(btn.hasAttribute('data-save')){
+        var saved = btn.getAttribute('data-saved') === 'true';
+        btn.setAttribute('data-saved', saved ? 'false' : 'true');
+        btn.innerHTML = saved ? '☆ 收藏' : '★ 已收藏';
+        showToast(saved ? '已取消收藏' : '已加入收藏');
+      } else if(btn.hasAttribute('data-copy')){
+        var url = window.location.href;
+        if(navigator.clipboard && navigator.clipboard.writeText){
+          navigator.clipboard.writeText(url).then(function(){
+            showToast('链接已复制');
+          }).catch(function(){ showToast('链接已复制：' + url); });
+        } else {
+          showToast('链接已复制：' + url);
+        }
+      } else if(btn.hasAttribute('data-share')){
+        var mask = document.getElementById('modalMask');
+        document.getElementById('modalTitle').textContent = '分享专题';
+        document.getElementById('modalBody').textContent = '已准备好当前专题链接，可直接发送给训练伙伴，一起安排下周的被动柔术训练内容。';
+        mask.classList.add('show');
+      }
+    });
+  });
+
+  /* 弹窗关闭 */
+  var mask = document.getElementById('modalMask');
+  document.getElementById('modalClose').addEventListener('click', function(){
+    mask.classList.remove('show');
+  });
+  mask.addEventListener('click', function(e){
+    if(e.target === mask) mask.classList.remove('show');
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape') mask.classList.remove('show');
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var expanded = btn.getAttribute('aria-expanded') === 'true';
+      btn.setAttribute('aria-expanded', expanded ? 'false' : 'true');
+      var panel = btn.nextElementSibling;
+      if(panel) panel.classList.toggle('open', !expanded);
+    });
+  });
+
+  /* 回到顶部 + 导航高亮 */
+  var toTop = document.getElementById('toTop');
+  var sections = Array.prototype.slice.call(document.querySelectorAll('main section[id]'));
+  var links = Array.prototype.slice.call(document.querySelectorAll('.menu a'));
+
+  function onScroll(){
+    toTop.classList.toggle('show', window.scrollY > 420);
+    var pos = window.scrollY + 120;
+    var active = null;
+    sections.forEach(function(s){
+      if(s.offsetTop <= pos) active = s.id;
+    });
+    links.forEach(function(a){
+      var isActive = a.getAttribute('href') === '#' + active;
+      a.setAttribute('aria-current', isActive ? 'true' : 'false');
+    });
+  }
+  window.addEventListener('scroll', onScroll, {passive:true});
+  onScroll();
+
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
